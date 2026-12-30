@@ -6,3 +6,5 @@ A small private tool. It uploads its owner's own videos to its owner's own YouTu
 - It asks Google for one permission: uploading videos to the owner's channel.
 
 [Privacy policy](https://github.com/yassinembarek655-rgb/upload-tool/blob/main/PRIVACY.md)
+
+[Terms of service](https://github.com/yassinembarek655-rgb/upload-tool/blob/main/TERMS.md)
